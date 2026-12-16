@@ -1,0 +1,27 @@
+name = "kuzey-izmir-emlak-worker"
+main = "src/index.mjs"
+compatibility_date = "2026-12-16"
+workers_dev = false
+preview_urls = false
+
+[observability]
+enabled = true
+head_sampling_rate = 0.1
+
+[vars]
+COLLECTOR_ENABLED = "false"
+ENABLED_PROVIDERS = ""
+
+[triggers]
+# Configure ["0 */6 * * *"] only after verified, authorized source fixtures and quota smoke tests.
+crons = []
+
+[[d1_databases]]
+binding = "KUZ_DB"
+database_name = "kuzey-izmir-emlak-dev-local"
+database_id = "00000000-0000-4000-8000-000000000001"
+migrations_dir = "migrations"
+
+[[kv_namespaces]]
+binding = "KUZ_CACHE"
+id = "00000000000000000000000000000001"

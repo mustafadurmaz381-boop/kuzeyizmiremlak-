@@ -1,0 +1,7 @@
+name = "kuzey-izmir-emlak"
+pages_build_output_dir = "./pages"
+compatibility_date = "2026-12-16"
+
+[[services]]
+binding = "KUZ_WORKER"
+service = "kuzey-izmir-emlak-worker"

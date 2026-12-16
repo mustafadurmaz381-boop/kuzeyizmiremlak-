@@ -1,0 +1,1 @@
+{"name":"kuzey-izmir-emlak","private":true,"type":"module","scripts":{"test":"node --test","worker:dev":"wrangler dev --config wrangler.worker.toml --port 8787","pages:dev":"wrangler pages dev pages --port 8788","db:local":"wrangler d1 migrations apply KUZ_DB --local --config wrangler.worker.toml"},"devDependencies":{"wrangler":"^4.0.0"}}

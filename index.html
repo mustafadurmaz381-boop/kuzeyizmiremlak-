@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>Kuzey İzmir Emlak</title><link rel="stylesheet" href="./style.css"><script src="./app.js" defer></script></head>
+<body><main>
+<header><span class="eyebrow">İZMİR · KUZEY EGE</span><h1>Kuzey İzmir Emlak</h1><p>Aliağa, Dikili, Foça ve Menemen ilanları tek yerde.</p><p id="fresh" class="muted" aria-live="polite"></p></header>
+<form id="filters" aria-label="İlan filtreleri">
+<label>İlçe<select name="district"><option value="">Tüm ilçeler</option><option value="aliaga">Aliağa</option><option value="dikili">Dikili</option><option value="foca">Foça</option><option value="menemen">Menemen</option></select></label>
+<label>İşlem<select name="deal"><option value="">Tümü</option><option value="sale">Satılık</option><option value="rent">Kiralık</option></select></label>
+<button type="submit">Listele</button>
+</form>
+<section aria-labelledby="results-title"><h2 id="results-title">İlanlar</h2><p id="status" role="status">İlanlar yükleniyor…</p><ul id="results" class="cards" aria-label="İlanlar"></ul><button id="more" type="button" hidden>Daha fazla ilan göster</button><button id="retry" type="button" hidden>Tekrar dene</button></section>
+<noscript>İlan listesini görmek için JavaScript’i etkinleştirin.</noscript>
+</main></body></html>
